@@ -6,4 +6,5 @@ This is the API document sample
 ## authentication
 ## Requests and responses
 ### balance
-### only GET operation
+### only `GET` operation
+endpoint is **`{{baseUrl}}/v1/balance`**

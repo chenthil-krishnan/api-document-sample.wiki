@@ -5,3 +5,5 @@ This is the API document sample
 ## How to connect
 ## authentication
 ## Requests and responses
+### balance
+### only GET operation

@@ -8,3 +8,6 @@ This is the API document sample
 ### balance
 ### only `GET` operation
 endpoint is **`{{baseUrl}}/v1/balance`**
+response code: `200 ok`
+{ "object": "balance", "available": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ] }
+      
